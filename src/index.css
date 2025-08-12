@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Billabong';
+    src: url(fonts/billabong.ttf)
+}
+
+@font-face {
+    font-family: 'instagram-sans';
+    src: url(fonts/Instagram\ Sans.ttf);
+}
+
+@font-face {
+    font-family: 'sans-bold';
+    src: url(fonts/Instagram\ Sans\ Medium.ttf);
+}
+
+.openpost {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-10%,-65%)
+}
